@@ -1,6 +1,7 @@
 import './App.css'
 import Button from './components/Buttons/Buttons.jsx'
 import Product from './components/Product/Product.jsx'
+import Tile from './components/Tile/Tile.jsx'
 import bag1 from './assets/bag_1.png';
 import bag2 from './assets/bag_2.png';
 import bag3 from './assets/bag_3.png';
@@ -54,20 +55,20 @@ function App() {
                 />
             </main>
             <footer>
-                <section className="footerText">
+                <Tile>
                     <h2>The brand</h2>
                     <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Assumenda cum dignissimos ducimus eligendi exercitationem incidunt nostrum sapiente sunt. Asperiores assumenda atque corporis magnam magni modi nulla perferendis quo quos vel.</p>
-                </section>
-                <section className="footerImg">
+                </Tile>
+                <Tile>
                     <img src={brand} alt="Doos met brandlogo"/>
-                </section>
-                <section className="footerImg">
+                </Tile>
+                <Tile>
                     <img src={story} alt="Twee vrouwen die elkaar lachend omhelzen"/>
-                </section>
-                <section className="footerText">
+                </Tile>
+                <Tile>
                     <h2>Our story</h2>
                     <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Assumenda cum dignissimos ducimus eligendi exercitationem incidunt nostrum sapiente sunt. Asperiores assumenda atque corporis magnam magni modi nulla perferendis quo quos vel.</p>
-                </section>
+                </Tile>
             </footer>
         </div>
     )
